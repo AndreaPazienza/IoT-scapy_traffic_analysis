@@ -1,12 +1,12 @@
 # IoT Network Traffic Analysis
 
-Challenge project for the Internet of Things course at Politecnico di Milano. The project addresses the analysis of CoAP, MQTT and MQTT-SN traffic from two packet captures, developed in Python with Scapy as Jupyter Notebooks. The repository contains the notebooks, the packet captures and the challenge report.
+Project for the Internet of Things course at Politecnico di Milano. The project addresses the analysis of CoAP, MQTT and MQTT-SN traffic from two packet captures, developed in Python with Scapy as Jupyter Notebooks. The repository contains the notebooks, the packet captures and the project report.
 
 ---
 
 ## Overview
 
-The goal of this project was to answer eight challenge questions about IoT application-layer protocols by inspecting two packet captures. The questions cover CoAP requests and responses, MQTT-SN traffic from a local broker, and MQTT sessions, including last will messages, retained messages and wildcard subscriptions.
+The goal of this project was to answer eight questions about IoT application-layer protocols by inspecting two packet captures. The questions cover CoAP requests and responses, MQTT-SN traffic from a local broker and MQTT sessions, including last will messages, retained messages and wildcard subscriptions.
 
 Wireshark was used to inspect the captures and identify the servers and brokers involved, while every answer was computed with Python scripts that filter and match packets with Scapy.
 
@@ -18,7 +18,7 @@ Wireshark was used to inspect the captures and identify the servers and brokers 
   - `Part_A.ipynb`: Answers questions CQ1–CQ4 on CoAP and MQTT-SN traffic.
   - `Part_B.ipynb`: Answers questions CQ5–CQ8 on MQTT traffic, using both captures.
   - `Input/`: Contains the packet captures `A.pcapng` and `B.pcapng`.
-- `Deliverables/`: Contains the challenge report.
+- `Deliverables/`: Contains the project report.
 
 ---
 
@@ -33,7 +33,7 @@ Wireshark was used to inspect the captures and identify the servers and brokers 
 
 ## Documentation
 
-- [Challenge report](Deliverables/Report.pdf)
+- [Project report](Deliverables/Report.pdf)
 
 ---
 
